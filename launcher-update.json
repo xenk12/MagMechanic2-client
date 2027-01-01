@@ -1,9 +1,9 @@
 {
-  "version": "1.4.23",
-  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.23/MagMechanicLauncher_Portable_1.4.23.zip",
+  "version": "1.4.30",
+  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.30/MagMechanicLauncher_Portable_1.4.30.zip",
   "portableZipMirrors": [
-    "https://mag-mechanics-2.playit.plus/downloads/1.4.23/MagMechanicLauncher_Portable_1.4.23.zip"
+    "https://mag-mechanics-2.playit.plus/downloads/1.4.30/MagMechanicLauncher_Portable_1.4.30.zip"
   ],
-  "portableSha256": "8ecce5fe4756f9b890c061050e9a07e63d201c79dc6a9c7f26bb99e8f222bb55",
-  "notes": "Углублённая проверка сети DNS/TCP/TLS, IPv4/IPv6 и Zapret/VPN/прокси с рекомендациями; кнопка папки игры; ограниченный повтор входа при сетевом сбое. Windows; серверный Guard и модпак не заменяются."
+  "portableSha256": "912bdc0c3c99aa68db5fbe8e0972ce27277d691a7f923b90acf4a150779a1c1e",
+  "notes": "Windows: NeoForge 21.1.265, актуальный каталог сервера и карантин несовместимого Octo Arms. После обновления запустите проверку модов."
 }
