@@ -1,9 +1,9 @@
 {
-  "version": "1.4.30",
-  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.30/MagMechanicLauncher_Portable_1.4.30.zip",
+  "version": "1.4.32",
+  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.32/MagMechanicLauncher_Portable_1.4.32.zip",
   "portableZipMirrors": [
-    "https://mag-mechanics-2.playit.plus/downloads/1.4.30/MagMechanicLauncher_Portable_1.4.30.zip"
+    "https://mag-mechanics-2.playit.plus/downloads/1.4.32/MagMechanicLauncher_Portable_1.4.32.zip"
   ],
-  "portableSha256": "912bdc0c3c99aa68db5fbe8e0972ce27277d691a7f923b90acf4a150779a1c1e",
-  "notes": "Windows: NeoForge 21.1.265, актуальный каталог сервера и карантин несовместимого Octo Arms. После обновления запустите проверку модов."
+  "portableSha256": "01829378ac3f54670a2f705a9d6785aa513d646da2c0bf85a903dc5556d7f037",
+  "notes": "Windows: обновлённое меню, контент и исправление конфликтов Connector. Обновите моды перед входом. Guard: регистрация через белый список и почту для сторонних клиентов, обычный вход через MM2. Отчёты: GitHub или почта."
 }
