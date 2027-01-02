@@ -1,9 +1,9 @@
 {
-  "version": "1.4.32",
-  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.32/MagMechanicLauncher_Portable_1.4.32.zip",
+  "version": "1.4.33",
+  "portableZipUrl": "https://github.com/xenk12/MagMechanic2-client/releases/download/launcher-1.4.33/MagMechanicLauncher_Portable_1.4.33.zip",
   "portableZipMirrors": [
-    "https://mag-mechanics-2.playit.plus/downloads/1.4.32/MagMechanicLauncher_Portable_1.4.32.zip"
+    "https://mag-mechanics-2.playit.plus/downloads/1.4.33/MagMechanicLauncher_Portable_1.4.33.zip"
   ],
-  "portableSha256": "01829378ac3f54670a2f705a9d6785aa513d646da2c0bf85a903dc5556d7f037",
-  "notes": "Windows: обновлённое меню, контент и исправление конфликтов Connector. Обновите моды перед входом. Guard: регистрация через белый список и почту для сторонних клиентов, обычный вход через MM2. Отчёты: GitHub или почта."
+  "portableSha256": "1d32392527ed82cef8a3173708e92bf63b3a057e00153b1016937a7c62296fe0",
+  "notes": "Windows: обновлённое оформление лаунчера, отображение новостей и дополнительная проверка связи с MM2 для пользователей Zapret. Профиль изменяется только по подтверждению, предусмотрен возврат исходного файла. Моды не изменились."
 }
